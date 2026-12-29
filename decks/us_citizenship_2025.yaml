@@ -5,8 +5,9 @@
 # - v4: Remove duplicate/invalid tribes from civ2025_115 (Teton removed, duplicates deduplicated)
 # - v5: Force update on devices where deck_versions was bumped but deck save failed (stuck at v2)
 # - v6: Bumped to v6 on 2026-05-08; updated to match USCIS 2025 official Q&A and converted answers to YAML lists
+# - v7: Added New Mexico officeholder examples after the 2026 election
 
-version: 6
+version: 7
 id: preinstalled_citizenship_2025
 name: US Citizenship Test (2025 - 128 Questions)
 description: 2025 version with 128 civics questions for naturalization test. Must answer 12 of 20 correctly to pass.
@@ -153,7 +154,9 @@ cards:
 
   - id: civ2025_23
     question: Who is one of your state's U.S. senators now?
-    answer: Answers will vary. [District of Columbia residents and residents of U.S. territories should answer that D.C. (or the territory where the applicant lives) has no U.S. senators.]
+    answer: |
+      Answers will vary. [District of Columbia residents and residents of U.S. territories should answer that D.C. (or the territory where the applicant lives) has no U.S. senators.]
+      New Mexico: Ben Ray Luján (D) or Martin Heinrich (D).
 
   - id: civ2025_24
     question: How many voting members are in the House of Representatives?
@@ -179,7 +182,11 @@ cards:
 
   - id: civ2025_29
     question: Name your U.S. representative.
-    answer: Answers will vary. [Residents of territories with nonvoting Delegates or Resident Commissioners may provide the name of that Delegate or Commissioner. Also acceptable is any statement that the territory has no (voting) representatives in Congress.]
+    answer:
+      - Answers will vary. [Residents of territories with nonvoting Delegates or Resident Commissioners may provide the name of that Delegate or Commissioner. Also acceptable is any statement that the territory has no (voting) representatives in Congress.]
+      - "New Mexico: Melanie Stansbury (D)"
+      - "New Mexico: Teresa Leger Fernandez (D)"
+      - "New Mexico: Gabe Vasquez (D)"
 
   - id: civ2025_30
     question: What is the name of the Speaker of the House of Representatives now?
@@ -373,7 +380,9 @@ cards:
 
   - id: civ2025_61
     question: Who is the governor of your state now?
-    answer: Answers will vary. [District of Columbia residents should answer that D.C. does not have a governor.]
+    answer: |
+      Answers will vary. [District of Columbia residents should answer that D.C. does not have a governor.]
+      New Mexico: Deb Haaland (D).
 
   - id: civ2025_62
     question: What is the capital of your state?

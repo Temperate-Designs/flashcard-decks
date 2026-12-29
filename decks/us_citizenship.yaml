@@ -3,8 +3,9 @@
 # - v3: Corrected Q39 (Samuel Alito typo), removed Arawak/Teton from Q87, added missing tribes, added Juneteenth to Q100
 # - v4: Re-publish to reach devices that missed v3 (v3 was never shipped to existing installs)
 # - v5: Force update on devices where deck_versions was bumped but deck save failed (stuck at v2)
+# - v6: Update New Mexico governor after the 2026 election
 
-version: 5
+version: 6
 id: preinstalled_citizenship
 name: US Citizenship Test
 description: All 100 civics questions for the naturalization test
@@ -258,7 +259,7 @@ cards:
 
   - id: civ_43
     question: Who is the Governor of your state now?
-    answer: Michelle Lujan Grisham (D)
+    answer: Deb Haaland (D)
 
   - id: civ_44
     question: What is the capital of your state?
